@@ -1,0 +1,54 @@
+body {
+background-color: #10002B;       /* Add a background color */
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;     /* Choose a font */
+color: #E0AAFF;
+align-items: center;    /* Center the game on the page */
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+}
+
+header {
+text-align: center;    /* Center the heading */
+}
+
+.pet-container {
+background-color: #240046;    /* Add a background color */
+padding: 1rem;    /* Add padding */
+width: 20rem;    /* Set a width */
+text-align: center;
+border-radius: 30px; /* Round the corners */
+}
+
+.pet-screen {
+background-color: #3C096C;    /* Add a background color */
+padding: 0.5rem;    /* Add padding */
+    /* Center the content */
+}
+
+#petFace {
+font-size: 2rem;    /* Increase the font size */
+letter-spacing: 0.4rem; /* Add spacing */
+}
+
+.stats {
+word-spacing: 0.2rem;    /* Add spacing */
+}
+
+.buttons {
+    /* Center the buttons */
+word-spacing: 0.5rem;    /* Add spacing between buttons */
+}
+
+button {
+padding: 0.5rem 1rem;    /* Add padding */
+border-style: none;    /* Remove or style the border */
+border-radius: 15px;    /* Round the corners */
+cursor: pointer;    /* Change the cursor */
+}
+
+button:hover {
+box-shadow: 0 1px 22px #7B2CBF;
+transform: translate(-1%, -1px);    /* Change the button appearance on hover */
+}
