@@ -14,7 +14,7 @@ const happinessDisplay = document.getElementById("happiness");
 // UPDATE THE GAME DISPLAY
 function updatePet() {
     
-        // Check if the hunger between 0 and 100
+    // Check if the hunger between 0 and 100
 
     // Check if the happiness between 0 and 100
     
